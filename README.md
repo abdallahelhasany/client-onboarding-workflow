@@ -27,7 +27,7 @@ php artisan migrate --seed
 php artisan serve
 ```
 
-Sign in as `abdallahel7asany@gmail.com` / `password` (admin), or `sara@example.com` / `omar@example.com` / `laila@example.com` with the same password. The seeder creates a six-stage template and three onboardings at different points in the pipeline, including one with an overdue stage.
+Sign in as `admin@example.test` / `password` (admin), or `sara@example.com` / `omar@example.com` / `laila@example.com` with the same password. The seeder creates a six-stage template and three onboardings at different points in the pipeline, including one with an overdue stage.
 
 ## Tests
 
