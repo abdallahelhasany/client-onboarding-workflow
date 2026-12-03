@@ -20,5 +20,6 @@
     </div>
     <button type="submit" class="btn" style="width:100%">Sign in</button>
   </form>
+  <p class="meta" style="text-align:center;margin:16px 0 0;font-size:12.5px;color:var(--muted)">Demo accounts: abdallahel7asany@gmail.com (admin), sara@example.com (manager), laila@example.com (member). Password: <span style="font-family:ui-monospace,monospace">password</span></p>
 </div>
 @endsection
